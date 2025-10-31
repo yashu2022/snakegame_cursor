@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐍 Snake Game</h1>
+        <div class="game-info">
+            <div class="score-board">
+                <span>Score: <span id="score">0</span></span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="500" height="500"></canvas>
+        <div id="gameOver" class="game-over hidden">
+            <h2>Game Over!</h2>
+            <p>Your Score: <span id="finalScore">0</span></p>
+            <button onclick="restartGame()">Play Again</button>
+        </div>
+        
+        <!-- Mobile Controls -->
+        <div class="mobile-controls">
+            <div class="direction-buttons">
+                <div class="row">
+                    <button type="button" class="direction-btn" data-direction="up">↑</button>
+                </div>
+                <div class="row">
+                    <button type="button" class="direction-btn" data-direction="left">←</button>
+                    <button type="button" class="direction-btn" data-direction="down">↓</button>
+                    <button type="button" class="direction-btn" data-direction="right">→</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <h3>Controls</h3>
+            <p><span id="desktopText">Use arrow keys to move the snake</span><span id="mobileText" class="hidden">Use buttons to move the snake</span></p>
+            <p>Eat orange dots to grow and increase your score!</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
